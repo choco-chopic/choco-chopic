@@ -97,7 +97,7 @@ Docker Compose · Gunicorn
 
 ## Selected Projects
 
-### [EEG Signal Connectivity Analysis](https://github.com/choco-chopic/diploma)
+### [EEG Signal Connectivity Analysis](https://github.com/choco-chopic/eeg-connectivity-analysis)
 
 University graduation research project.
 
@@ -105,11 +105,11 @@ Scientific software for processing and analyzing
 multichannel electrophysiological signals.
 
 - Signal preprocessing and quality assessment
-- Time-domain and frequency-domain analysis
+- Event-based spectral connectivity analysis
 - Statistical connectivity estimation
 - Scientific data analysis and reporting
 
-`Python` `NumPy` `SciPy` `Pandas` `MNE-Python`
+`Python` `NumPy` `Pandas` `MNE-Python` `MNE-Connectivity`
 
 ### Robotics & Intelligent Systems
 
@@ -131,21 +131,21 @@ and image processing using OpenCV.
 
 `Python` `OpenCV` `Computer Vision`
 
-### [Data Science Projects](https://github.com/choco-chopic/sf_data_science)
+### [Data Science Projects](https://github.com/choco-chopic/data-science-portfolio)
 
 Academic projects and experiments involving
 data analysis and computational methods.
 
 `Python` `Data Science` `Jupyter`
 
-### [Data Cleaning & Exploratory Analysis](https://github.com/choco-chopic/df_datasciense_DataCleaningProject)
+### [Data Cleaning & Exploratory Analysis](https://github.com/choco-chopic/hh-resume-data-analysis)
 
 Data preprocessing and exploratory analysis
 of a HeadHunter resume dataset.
 
 `Python` `Data Analysis` `Data Visualization`
 
-### [Building Report](https://github.com/choco-chopic/spb_building_report)
+### [Building Report](https://github.com/choco-chopic/building-report-api)
 
 Backend application for building-related data
 processing and report generation.
